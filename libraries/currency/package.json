@@ -1,0 +1,39 @@
+{
+  "name": "@exodus/currency",
+  "version": "6.3.1",
+  "description": "Currency support.",
+  "type": "module",
+  "main": "src/index.js",
+  "author": "Exodus Movement, Inc.",
+  "license": "MIT",
+  "homepage": "https://github.com/ExodusMovement/hydra/tree/master/libraries/currency",
+  "files": [
+    "src",
+    "CHANGELOG.md",
+    "!**/__tests__/**"
+  ],
+  "dependencies": {
+    "@exodus/bigint": "^4.0.0",
+    "lodash": "^4.17.11",
+    "minimalistic-assert": "^1.0.1"
+  },
+  "devDependencies": {
+    "bn.js": "^5.2.1"
+  },
+  "scripts": {
+    "test": "run -T exodus-test --jest",
+    "lint": "run -T eslint .",
+    "lint:fix": "yarn lint --fix"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ExodusMovement/hydra.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ExodusMovement/hydra/issues?q=is%3Aissue+is%3Aopen+label%3Acurrency"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": false
+  }
+}

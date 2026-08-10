@@ -1,0 +1,30 @@
+{
+  "name": "@exodus/retry",
+  "version": "1.2.1",
+  "description": "Utility for wrapping async functions with retry logic",
+  "author": "Exodus Movement, Inc.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ExodusMovement/hydra.git"
+  },
+  "homepage": "https://github.com/ExodusMovement/hydra/tree/master/libraries/retry",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ExodusMovement/hydra/issues?q=is%3Aissue+is%3Aopen+label%3Aretry"
+  },
+  "type": "module",
+  "main": "src/index.js",
+  "files": [
+    "src",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "lint": "run -T eslint .",
+    "lint:fix": "yarn lint --fix",
+    "test": "run -T exodus-test --jest"
+  },
+  "dependencies": {
+    "p-retry": "^1.0.0"
+  }
+}

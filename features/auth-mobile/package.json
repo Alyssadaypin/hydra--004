@@ -1,0 +1,51 @@
+{
+  "name": "@exodus/auth-mobile",
+  "author": "Exodus Movement, Inc.",
+  "license": "MIT",
+  "version": "6.8.0",
+  "description": "Module to simplify dealing with mobile device authentication mechanisms",
+  "homepage": "https://github.com/ExodusMovement/exodus-hydra/tree/master/features/auth-mobile",
+  "bugs": {
+    "url": "https://github.com/ExodusMovement/exodus-hydra/issues?q=is%3Aissue+is%3Aopen+label%3Aauth-mobile"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ExodusMovement/exodus-hydra.git"
+  },
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "api",
+    "atoms",
+    "module",
+    "plugin",
+    "redux",
+    "report",
+    "CHANGELOG.md",
+    "README.md",
+    "constants.js",
+    "!**/__tests__/**"
+  ],
+  "dependencies": {
+    "@exodus/atoms": "^9.0.0",
+    "@exodus/basic-utils": "^3.0.1",
+    "@exodus/react-native-biometrics": "^0.3.0",
+    "@exodus/react-native-keychain": "^4.0.7",
+    "@exodus/zod": "^3.24.3",
+    "lodash": "^4.17.21"
+  },
+  "scripts": {
+    "test": "run -T exodus-test --jest",
+    "lint": "run -T eslint -c ../../eslint.config.mjs"
+  },
+  "devDependencies": {
+    "react-native": "^0.71.11"
+  },
+  "peerDependencies": {
+    "react-native": "^0.71.11"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": false
+  }
+}

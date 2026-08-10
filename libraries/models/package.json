@@ -1,0 +1,48 @@
+{
+  "name": "@exodus/models",
+  "version": "13.1.0",
+  "description": "Containers for common business objects in the wild world of Exodus wallets",
+  "type": "module",
+  "main": "lib/index.js",
+  "author": "Exodus Movement, Inc.",
+  "license": "MIT",
+  "homepage": "https://github.com/ExodusMovement/exodus-hydra/tree/master/libraries/models",
+  "files": [
+    "lib",
+    "!**/__tests__/**",
+    "CHANGELOG.md"
+  ],
+  "dependencies": {
+    "@exodus/currency": "^6.0.0",
+    "@exodus/serialization": "^2.1.0",
+    "bip32-path": "^0.4.2",
+    "lodash": "^4.17.11",
+    "minimalistic-assert": "^1.0.1",
+    "proxy-freeze": "^1.0.0"
+  },
+  "devDependencies": {
+    "@exodus/assets": "^11.0.0",
+    "@exodus/assets-base": "^10.0.0",
+    "@exodus/bytes": "^1.0.0-rc.6"
+  },
+  "scripts": {
+    "test": "run -T exodus-test --jest --esbuild",
+    "build": "yarn run -T tsc -p tsconfig.build.json",
+    "build:watch": "yarn run -T tsc -p tsconfig.build.json --watch",
+    "clean": "yarn run -T tsc --build --clean",
+    "prepublishOnly": "yarn run -T build --scope @exodus/models",
+    "lint": "run -T tsc --noEmit && run -T eslint .",
+    "lint:fix": "yarn lint --fix"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ExodusMovement/exodus-hydra.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ExodusMovement/exodus-hydra/issues?q=is%3Aissue+is%3Aopen+label%3Amodels"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": false
+  }
+}

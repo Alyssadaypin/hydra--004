@@ -1,0 +1,72 @@
+{
+  "name": "@exodus/wallet-accounts",
+  "version": "20.4.0",
+  "description": "CRUD interface for managing wallet accounts, a.k.a. portfolios.",
+  "author": "Exodus Movement, Inc.",
+  "homepage": "https://github.com/ExodusMovement/exodus-hydra/tree/master/features/wallet-accounts",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./redux": "./lib/redux/index.js",
+    "./redux/index.js": "./lib/redux/index.js",
+    "./redux/*": "./lib/redux/*",
+    "./atoms/*": "./lib/atoms/*",
+    "./migrations/*": "./lib/migrations/*"
+  },
+  "files": [
+    "lib/",
+    "CHANGELOG.md",
+    "!**/__tests__/**"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ExodusMovement/exodus-hydra.git"
+  },
+  "scripts": {
+    "build": "run -T tsc -p tsconfig.build.json",
+    "build:watch": "run -T tsc -p tsconfig.build.json --watch",
+    "clean": "run -T tsc --build --clean",
+    "lint": "run -T tsc --noEmit && run -T eslint .",
+    "lint:fix": "yarn lint --fix",
+    "test": "run -T exodus-test --jest --esbuild",
+    "prepublishOnly": "yarn run -T build --scope @exodus/wallet-accounts"
+  },
+  "bugs": {
+    "url": "https://github.com/ExodusMovement/exodus-hydra/issues?q=is%3Aissue+is%3Aopen+label%3Awallet-accounts"
+  },
+  "dependencies": {
+    "@exodus/atoms": "^10.0.0",
+    "@exodus/basic-utils": "^3.7.3",
+    "@exodus/core-selectors": "^4.0.0",
+    "@exodus/dependency-types": "^2.1.1",
+    "@exodus/fusion-atoms": "^1.2.1",
+    "@exodus/logger": "^1.2.3",
+    "@exodus/models": "^12.18.0",
+    "@exodus/safe-string": "^1.1.0",
+    "@exodus/storage-interface": "^1.0.1",
+    "@exodus/typeforce": "^1.19.0",
+    "@exodus/zod": "^3.24.2",
+    "lodash": "^4.17.21",
+    "make-concurrent": "^5.3.0",
+    "minimalistic-assert": "^1.0.1",
+    "p-defer": "^4.0.0",
+    "proxy-freeze": "^1.0.0",
+    "reselect": "^3.0.1"
+  },
+  "devDependencies": {
+    "@exodus/argo": "workspace:^",
+    "@exodus/dependency-injection": "workspace:^",
+    "@exodus/fusion-local": "workspace:^",
+    "@exodus/redux-dependency-injection": "workspace:^",
+    "@exodus/storage-memory": "workspace:^",
+    "delay": "^6.0.0",
+    "jest-when": "^3.5.2",
+    "redux": "^4.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": false
+  }
+}

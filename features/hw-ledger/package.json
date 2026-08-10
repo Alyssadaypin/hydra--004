@@ -1,0 +1,68 @@
+{
+  "name": "@exodus/hw-ledger",
+  "version": "3.9.0",
+  "description": "The ledger module",
+  "author": "Exodus Movement, Inc.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ExodusMovement/exodus-hydra.git"
+  },
+  "homepage": "https://github.com/ExodusMovement/exodus-hydra/tree/master/features/hw-ledger",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ExodusMovement/exodus-hydra/issues?q=is%3Aissue+is%3Aopen+label%3Ahw-ledger"
+  },
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "./README.md",
+    "./CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "run -T tsc -p tsconfig.build.json",
+    "build:watch": "run -T tsc -w -p tsconfig.build.json",
+    "clean": "run -T tsc --build --clean",
+    "test": "run -T exodus-test --jest --esbuild",
+    "zemu:install": "docker pull zondax/builder-zemu:speculos-ef9610662dc90a1eeddba7c991e3ef7c53c4e258",
+    "test:integration": "yarn zemu:install && RUN_TESTS=integration run test",
+    "lint": "run -T eslint .",
+    "lint:fix": "yarn lint --fix",
+    "prepublishOnly": "yarn run -T build --scope @exodus/hw-ledger"
+  },
+  "dependencies": {
+    "@exodus/atoms": "^9.0.0",
+    "@exodus/bip322-js": "^3.1.0",
+    "@exodus/bitcoinjs": "^2.0.0",
+    "@exodus/bytes": "^1.0.0-rc.6",
+    "@exodus/crypto": "^1.0.0-rc.29",
+    "@exodus/ethereumjs": "^1.5.0",
+    "@exodus/ethersproject-transactions": "^5.4.2-exodus.0",
+    "@exodus/hw-common": "^3.4.0",
+    "@exodus/ledger-bitcoin": "^0.2.3-exodus.6",
+    "@exodus/ledgerhq-devices": "^8.1.0-exodus.3",
+    "@exodus/ledgerhq-hw-app-eth": "^6.33.7-exodus.8",
+    "@exodus/redux-dependency-injection": "^4.0.0",
+    "@exodus/ripple-binary-codec": "^0.2.6",
+    "@ledgerhq/hw-app-solana": "^7.0.10",
+    "@ledgerhq/hw-app-trx": "^6.29.4",
+    "@ledgerhq/hw-app-xrp": "^6.32.7",
+    "@ledgerhq/hw-transport": "^6.28.5",
+    "minimalistic-assert": "^1.0.1",
+    "semver": "^7.3.5"
+  },
+  "devDependencies": {
+    "@exodus/bip32": "^4.1.0",
+    "@exodus/dependency-types": "workspace:^",
+    "@solana/web3.js": "^1.78.0",
+    "@types/minimalistic-assert": "^1.0.1",
+    "@types/semver": "^7.3.5",
+    "@zondax/zemu": "^0.51.0",
+    "ecpair": "^2.1.0",
+    "p-defer": "^4.0.1",
+    "redux": "^4.2.1"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": false
+  }
+}

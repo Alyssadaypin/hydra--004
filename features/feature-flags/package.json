@@ -1,0 +1,57 @@
+{
+  "name": "@exodus/feature-flags",
+  "type": "module",
+  "version": "6.1.2",
+  "description": "Module for monitoring/controlling the currently available features based on remoteConfig, device geolocation, etc",
+  "author": "Exodus Movement, Inc.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ExodusMovement/exodus-hydra.git"
+  },
+  "homepage": "https://github.com/ExodusMovement/exodus-hydra/tree/master/features/feature-flags",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ExodusMovement/exodus-hydra/issues?q=is%3Aissue+is%3Aopen+label%3Afeature-flags"
+  },
+  "main": "index.js",
+  "files": [
+    "api",
+    "atoms",
+    "module",
+    "plugin",
+    "redux",
+    "shared",
+    "index.d.ts",
+    "CHANGELOG.md",
+    "README.md",
+    "!**/__tests__/**",
+    "!**/*.test.js"
+  ],
+  "scripts": {
+    "lint": "run -T eslint -c ../../eslint.config.mjs",
+    "lint:fix": "yarn lint --fix",
+    "test": "run -T exodus-test --jest"
+  },
+  "dependencies": {
+    "@exodus/atoms": "^9.0.0",
+    "@exodus/basic-utils": "^3.0.1",
+    "@exodus/feature-control": "^2.2.3",
+    "@exodus/remote-config-atoms": "^1.1.0",
+    "@exodus/typeforce": "^1.18.0",
+    "minimalistic-assert": "^1.0.1",
+    "reselect": "^3.0.1",
+    "semver": ">5 <7"
+  },
+  "devDependencies": {
+    "@exodus/dependency-injection": "workspace:^",
+    "@exodus/redux-dependency-injection": "workspace:^",
+    "@exodus/remote-config": "workspace:^",
+    "@exodus/storage-memory": "workspace:^",
+    "@types/minimalistic-assert": "^1.0.1",
+    "events": "^3.3.0",
+    "redux": "^4.2.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

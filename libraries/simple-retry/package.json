@@ -1,0 +1,35 @@
+{
+  "name": "@exodus/simple-retry",
+  "version": "1.0.2",
+  "description": "Simple Retry",
+  "main": "src/index.js",
+  "type": "module",
+  "files": [
+    "src",
+    "CHANGELOG.md"
+  ],
+  "author": "Exodus Movement, Inc.",
+  "license": "MIT",
+  "homepage": "https://github.com/ExodusMovement/hydra/tree/master/libraries/simple-retry",
+  "scripts": {
+    "format": "run -T prettier --write '**/*.js'",
+    "lint": "run -T eslint .",
+    "lint:fix": "yarn lint --fix",
+    "test": "run -T exodus-test --jest",
+    "test:watch": "yarn test --watch"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "delay": "^4.0.1",
+    "ms": "^2.1.1"
+  },
+  "bugs": {
+    "url": "https://github.com/ExodusMovement/hydra/issues?q=is%3Aissue+is%3Aopen+label%3Asimple-retry"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ExodusMovement/hydra.git"
+  }
+}

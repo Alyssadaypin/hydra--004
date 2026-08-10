@@ -1,0 +1,34 @@
+{
+  "name": "@exodus/auth-client-base",
+  "type": "module",
+  "version": "2.2.0",
+  "main": "index.js",
+  "description": "Signature based authentication client, as used in the PrimeTrust and Shares projects",
+  "license": "MIT",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "run -T exodus-test --jest"
+  },
+  "files": [
+    "CHANGELOG.md",
+    "client.js"
+  ],
+  "dependencies": {
+    "@exodus/basic-utils": "^3.2.0",
+    "@exodus/fetch": "^1.2.0",
+    "@exodus/typeforce": "^1.18.0",
+    "lodash": "^4.17.11"
+  },
+  "homepage": "https://github.com/ExodusMovement/exodus-hydra/tree/master/libraries/auth-client-base",
+  "bugs": {
+    "url": "https://github.com/ExodusMovement/exodus-hydra/issues?q=is%3Aissue+is%3Aopen+label%3Aauth-client-base"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ExodusMovement/exodus-hydra.git"
+  },
+  "author": "Exodus Movement, Inc.",
+  "publishConfig": {
+    "access": "public"
+  }
+}
